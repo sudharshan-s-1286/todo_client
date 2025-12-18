@@ -1,0 +1,145 @@
+/* General styling for the component container */
+.todolist {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    min-height: 100vh;
+    background-color: #f0f2f5;
+    /* Light grey background for the page */
+}
+
+/* Style for the main Todo List title */
+.todolist h2 {
+    color: #1976d2;
+    /* Primary Material UI Blue */
+    margin-bottom: 30px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Container for the input field and the ADD button */
+.box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    /* Space between input box and button stack */
+    width: 100%;
+    max-width: 500px;
+    /* Constrain the input area size */
+    margin-bottom: 40px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Adjust the full-width Text Field container */
+.box>div:first-child {
+    width: 100%;
+}
+
+/* Style for the ADD TODO LIST button */
+.button {
+    width: 100%;
+    /* Make the button full width inside the stack/box */
+    padding: 10px 0;
+    font-weight: bold !important;
+    letter-spacing: 1px;
+}
+
+/* Container for the actual Todo list (the <ul>) */
+.todolist>div:last-child {
+    width: 100%;
+    max-width: 600px;
+    /* Slightly wider than the input box for visual balance */
+}
+
+/* Unordered list styling */
+.todolist ul {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+}
+
+/* Individual list item styling */
+.list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    margin-bottom: 10px;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-left: 5px solid #4caf50;
+    /* Green highlight for the left border */
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.list:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    transform: translateY(-2px);
+}
+
+/* Style for the todo text */
+.list h3 {
+    flex-grow: 1;
+    /* Allows the text to take up available space */
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: normal;
+    color: #333;
+    word-break: break-word;
+    /* Ensures long words wrap */
+    padding-right: 10px;
+}
+
+/* Container for the delete and edit icons */
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-shrink: 0;
+    /* Prevents icons from shrinking */
+}
+
+/* Icon button hover effects */
+.icons .MuiIconButton-root:hover {
+    background-color: #f5f5f5;
+}
+
+/* Specific color for Delete icon */
+.icons .MuiSvgIcon-root:first-child {
+    color: #f44336;
+    /* Red */
+}
+
+/* Specific color for Edit icon */
+.icons .MuiSvgIcon-root:last-child {
+    color: #ff9800;
+    /* Amber/Orange */
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .todolist {
+        padding: 20px 10px;
+    }
+
+    .box {
+        padding: 15px;
+        margin-bottom: 30px;
+    }
+
+    .list {
+        flex-direction: row;
+        align-items: center;
+        padding: 10px 15px;
+    }
+
+    .list h3 {
+        font-size: 1rem;
+    }
+}
